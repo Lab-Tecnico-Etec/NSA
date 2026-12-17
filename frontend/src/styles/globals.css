@@ -112,3 +112,35 @@ button,input{
 .logout-button:hover{background:#fff5f4}
 .login-role-select{width:100%;padding:11px 12px;border:1px solid var(--border);border-radius:9px;background:#fff;color:var(--text)}
 @media(max-width:470px){.profile-logout{align-items:stretch;flex-direction:column}.logout-button{width:100%}}
+
+
+/* Acessibilidade: foco visível e respeito à preferência por movimento reduzido. */
+:focus-visible{
+  outline:3px solid #4b83b8;
+  outline-offset:3px;
+}
+.skip-link{
+  position:fixed;
+  top:10px;
+  left:10px;
+  z-index:100;
+  transform:translateY(-160%);
+  padding:10px 14px;
+  border-radius:9px;
+  background:#fff;
+  color:var(--text);
+  box-shadow:var(--shadow);
+  font-size:13px;
+  font-weight:700;
+}
+.skip-link:focus{
+  transform:translateY(0);
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{
+    scroll-behavior:auto!important;
+    animation-duration:.01ms!important;
+    animation-iteration-count:1!important;
+    transition-duration:.01ms!important;
+  }
+}
