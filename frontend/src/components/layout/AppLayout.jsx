@@ -34,6 +34,7 @@ export default function AppLayout({ children, title = "Início" }) {
 
   return (
     <div className={`app-shell ${collapsed ? "sidebar-collapsed" : ""}`}>
+      <a className="skip-link" href="#main-content">Pular para o conteúdo</a>
       <aside
         id="primary-navigation"
         className={`sidebar ${mobileOpen ? "mobile-open" : ""}`}
@@ -104,7 +105,7 @@ export default function AppLayout({ children, title = "Início" }) {
             </NavLink>
           </div>
         </header>
-        <main className="content">{children}</main>
+        <main id="main-content" className="content" tabIndex="-1">{children}</main>
       </div>
     </div>
   );
