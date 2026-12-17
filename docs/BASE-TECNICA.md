@@ -1,66 +1,39 @@
 # Base técnica e arquitetura em evolução
 
 ## Princípios
-
-1. **Separação de responsabilidades:** interface, API, domínio, persistência e integrações não devem ficar acoplados.
-2. **Segurança por padrão:** autorização é aplicada no backend em cada operação e recurso; esconder botões no frontend não é controle de acesso.
-3. **Privacidade:** dados acadêmicos são sensíveis no contexto da instituição; usar fixtures fictícias durante o desenvolvimento.
-4. **Rastreabilidade:** alterações críticas, especialmente em registros acadêmicos, precisam de histórico auditável.
-5. **Resiliência:** falhas de serviços externos não devem derrubar toda a experiência; atualizações devem permitir implantação controlada e rollback.
-6. **Acessibilidade e responsividade:** interface deve funcionar com teclado, leitores de tela, zoom e telas pequenas.
-7. **Evolução incremental:** contratos e módulos pequenos, testes automatizados e documentação atualizada.
+1. Separar interface, API, domínio, persistência e integrações.
+2. Aplicar autorização no backend em cada operação e recurso.
+3. Usar fixtures fictícias durante o desenvolvimento.
+4. Manter histórico/auditoria para alterações críticas.
+5. Projetar resiliência, implantação controlada e rollback.
+6. Garantir acessibilidade e responsividade.
+7. Evoluir incrementalmente com contratos, testes e documentação.
 
 ## Arquitetura de referência — proposta, não implementação
 
 ### Frontend
-- React + JavaScript + Vite, reaproveitando a base do protótipo.
-- React Router para navegação.
-- Componentes comuns e layouts separados das páginas.
-- Camada de serviços HTTP para comunicação com API.
-- Dados simulados isolados em fixtures de teste/desenvolvimento, nunca misturados com dados oficiais.
+React + JavaScript + Vite, reaproveitando a base do protótipo; React Router; componentes e layouts compartilhados; camada HTTP; fixtures isoladas de dados oficiais.
 
 ### Backend
-A proposta anterior de arquitetura considera **FastAPI**, APIs públicas e administrativas separadas conforme necessidade, validação com schemas, serviços de domínio e persistência isolada. O desenho definitivo deve evitar duplicação de regras entre rotas e páginas.
+A proposta anterior considera FastAPI, APIs públicas e administrativas separadas conforme necessidade, validação por schemas, serviços de domínio e persistência isolada. O desenho definitivo deve evitar regras duplicadas entre rotas e páginas.
 
 ### Dados
-- **PostgreSQL** como banco relacional proposto.
-- **Alembic** para migrações versionadas.
-- Chaves e relacionamentos explícitos para estudantes, turmas, matrículas, disciplinas, registros acadêmicos e solicitações, após validação do domínio.
-- Histórico/auditoria para operações sensíveis.
-- Estratégia de backup, restauração e retenção a definir antes de dados reais.
+PostgreSQL e Alembic são a referência proposta. Entidades, chaves e relacionamentos para estudantes, turmas, matrículas, disciplinas, registros acadêmicos e solicitações precisam ser validados. Operações sensíveis exigem histórico auditável. Backup, restauração e retenção devem ser definidos antes de dados reais.
 
 ### Segurança
-A proposta histórica inclui hash de senha com Argon2, tokens/sessões, MFA TOTP quando aplicável, limitação de requisições com Redis e auditoria. São referências de desenho a validar, não recursos existentes neste repositório.
+A proposta histórica inclui Argon2 para hash de senhas, tokens/sessões, MFA TOTP quando aplicável, rate limiting com Redis e auditoria. São referências de desenho, não recursos existentes.
 
-Requisitos mínimos a detalhar:
-- autenticação e autorização no servidor;
-- controle por papel e por vínculo com unidade/turma/registro;
-- proteção contra enumeração, força bruta e abuso;
-- gestão e revogação de sessões;
-- cookies seguros quando a arquitetura web permitir, proteção CSRF e CORS restrito;
-- segredos fora do código e do bundle frontend;
-- trilha de auditoria protegida;
-- proteção de arquivos/documentos e URLs temporárias;
-- testes de segurança e revisão de dependências.
+Requisitos a detalhar: autenticação e autorização no servidor; controle por papel e vínculo com unidade/turma/registro; proteção contra abuso; gestão e revogação de sessões; cookies seguros, CSRF e CORS restrito; segredos fora do código; auditoria protegida; proteção de documentos e URLs temporárias; testes de segurança.
 
-### Redis
-Redis é uma opção para rate limiting, cache ou tarefas assíncronas se a necessidade for comprovada. Não deve ser adicionado por padrão sem requisitos, métricas e plano operacional.
+Redis será adotado para rate limiting, cache ou tarefas assíncronas se houver necessidade comprovada e plano operacional.
 
 ### Web e executável
-O produto deverá oferecer experiência web e executável. A estratégia de distribuição do executável (empacotamento do frontend, atualizações, assinatura, armazenamento local e comunicação com API) permanece em aberto e precisa de ADR próprio. Não duplicar regras de negócio no cliente desktop.
+O produto terá experiência web e executável. Distribuição, empacotamento, atualizações, assinatura e armazenamento local exigem ADR próprio. Regras de negócio não devem ser duplicadas no cliente desktop.
 
-## Separação do Portal CPS
-
-O NSA é o ambiente autenticado de gestão/acompanhamento escolar. O Portal CPS é a experiência pública de descoberta, apresentação institucional, projetos, portfólios, eventos e oportunidades. A integração entre eles deve ocorrer por contratos explícitos, identidade visual coerente e links/serviços autorizados, sem acoplamento de repositórios.
+## Relação com o Portal CPS
+O NSA é o ambiente autenticado de gestão/acompanhamento escolar. O Portal CPS é a experiência pública de descoberta, apresentação institucional, projetos, portfólios, eventos e oportunidades. Integração por contratos explícitos e serviços autorizados, sem acoplamento de repositórios.
 
 ## Fases sugeridas
+F0 governança e requisitos; F1 frontend/design system; F2 contratos e backend; F3 identidade/autorização; F4 módulos acadêmicos e auditoria; F5 executável/integração/implantação; F6 testes de aceitação, acessibilidade, segurança e documentação.
 
-- F0 — governança, requisitos, riscos e decisões arquiteturais.
-- F1 — fundação frontend, design system, navegação e testes.
-- F2 — contratos de API e backend mínimo.
-- F3 — identidade, autenticação e autorização.
-- F4 — módulos acadêmicos priorizados e auditoria.
-- F5 — experiência executável, integração CPS e implantação.
-- F6 — testes de aceitação, acessibilidade, segurança e documentação.
-
-A ordem e o escopo de cada fase serão confirmados com a equipe e orientação.
+Escopo e ordem serão validados com equipe e orientação.
