@@ -47,3 +47,14 @@
 ## Critério para encerrar o NSA-teste
 
 Não excluir a origem enquanto houver código, assets, histórico, documentação ou decisões ainda não preservados. A conclusão da migração será registrada no destino, com lista do que foi aproveitado, refeito e descartado e validação explícita do repositório final.
+
+
+## Conferência da migração inicial (17/12/2026)
+
+- A auditoria da árvore `main` da origem identificou 26 arquivos não vazios relevantes em `src/`, `tests/`, `index.html`, `package.json` e `vite.config.js`; os 26 estão representados sob `frontend/` no destino.
+- Dez entradas `.gitkeep` da origem eram apenas marcadores de diretórios vazios; não foram copiadas como código. Os diretórios podem ser recriados quando os módulos forem implementados.
+- O `package-lock.json` foi preservado em `frontend/` e o nome do pacote ajustado para `nsa-frontend`; a CI usa `npm ci` para instalação reproduzível.
+- `README-NAVEGACAO.md` foi preservado em `frontend/README-NAVEGACAO.md`.
+- A arquitetura do protótipo foi preservada em `docs/PROTOTYPE-ARCHITECTURE.md`, enquanto `docs/PRODUCT-SCOPE.md` e `docs/FOUNDATION.md` registram a direção oficial do TCC.
+- A configuração Dependabot foi adaptada para monitorar `/frontend` e GitHub Actions. O `.gitignore` do destino já contempla Node, Python, caches e arquivos de ambiente.
+- A branch de origem `Lvc4br/NSA-teste` continua intacta. A migração ainda requer revisão visual/funcional e validação final da CI antes de qualquer exclusão da origem.
