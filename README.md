@@ -29,6 +29,7 @@ Este repositório está na fase de fundação. O protótipo anterior em [Lvc4br/
 
 ## Documentação
 
+- [Escopo de produto e requisitos obrigatórios do TCC](docs/PRODUCT-SCOPE.md)
 - [Fundação e princípios](docs/FOUNDATION.md)
 - [Inventário e plano de migração](docs/MIGRATION-INVENTORY.md)
 
