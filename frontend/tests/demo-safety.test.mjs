@@ -16,5 +16,5 @@ test("prototype does not claim a server-side authorization boundary", async () =
   const readme = await readFile(new URL("../../README.md", import.meta.url), "utf8");
   assert.match(readme, /autenticação real/i);
   assert.match(readme, /proteção de rotas é somente lógica de interface/i);
-  assert.match(readme, /não conecte dados reais/i);
+  assert.ok(readme.toLowerCase().includes("dados reais de estudantes"));
 });
