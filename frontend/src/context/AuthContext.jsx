@@ -3,21 +3,22 @@ import { student, teacher } from "../services/mock/mockData";
 
 const AuthContext = createContext(null);
 
+// Sessão exclusivamente demonstrativa. Não autentica nem identifica usuários reais.
 export function AuthProvider({ children }) {
   const [user, setUser] = useState(() => {
-    if (sessionStorage.getItem("nsa2-logged-out") === "true") {
-      return null;
-    }
+    if (sessionStorage.getItem("nsa2-logged-out") === "true") return null;
 
-    return sessionStorage.getItem("nsa2-role") === "Professor"
-      ? teacher
-      : { ...student, role: "Aluno" };
+    const role = sessionStorage.getItem("nsa2-role");
+    if (role === "Professor") return teacher;
+    if (role === "Aluno") return { ...student, role: "Aluno" };
+    return null;
   });
 
   function logIn(role = "Aluno") {
+    const selectedRole = role === "Professor" ? "Professor" : "Aluno";
     sessionStorage.removeItem("nsa2-logged-out");
-    sessionStorage.setItem("nsa2-role", role);
-    setUser(role === "Professor" ? teacher : { ...student, role: "Aluno" });
+    sessionStorage.setItem("nsa2-role", selectedRole);
+    setUser(selectedRole === "Professor" ? teacher : { ...student, role: "Aluno" });
   }
 
   function logOut() {
