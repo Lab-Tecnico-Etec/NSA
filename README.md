@@ -15,7 +15,7 @@ A integração entre os produtos será feita posteriormente por contratos e APIs
 
 Este repositório está na fase de fundação. O protótipo anterior em [Lvc4br/NSA-teste](https://github.com/Lvc4br/NSA-teste) será tratado como referência de código e interface, não como arquitetura definitiva.
 
-**Ainda não é um sistema acadêmico operacional.** Não conecte dados reais de estudantes, professores ou unidades escolares. Funcionalidades, regras institucionais e escopo final dependem de validação com a ETEC e orientação do TCC.
+**Ainda não é um sistema acadêmico operacional. No protótipo, a proteção de rotas é somente lógica de interface e não constitui controle de acesso.** Não conecte dados reais de estudantes, professores ou unidades escolares. Funcionalidades, regras institucionais e escopo final dependem de validação com a ETEC e orientação do TCC.
 
 ## Diretrizes técnicas
 
