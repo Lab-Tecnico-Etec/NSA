@@ -45,3 +45,36 @@ Este repositório está na fase de fundação. O protótipo anterior em [Lvc4br/
 O NSA é um dos dois produtos do ecossistema proposto no TCC **“Ecossistema Digital de Gestão, Inovação e Conexão Educacional: NSA 2.0 e Portal CPS”**. A arquitetura detalhada, os diagramas e os contratos transversais permanecem centralizados no repositório [Lab-Tecnico-Etec/lab-central](https://github.com/Lab-Tecnico-Etec/lab-central/tree/main/projetos/tcc-etec/arquitetura).
 
 O escopo, a aprovação formal e o cronograma acadêmico ainda precisam ser validados com a instituição.
+
+## Estrutura atual
+
+```text
+frontend/   aplicação React/Vite migrada do protótipo, com dados fictícios
+backend/    API FastAPI inicial, com endpoint de health check
+ docs/      fundação técnica e plano de migração
+.github/   automação de CI
+```
+
+## Executar localmente
+
+Frontend:
+
+```bash
+cd frontend
+npm install
+npm run dev
+npm test
+npm run build
+```
+
+Backend (em outro terminal):
+
+```bash
+cd backend
+python -m venv .venv
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+pytest
+```
+
+A API inicial responde em `/api/v1/health`. Isso verifica somente a disponibilidade do serviço; não representa autenticação ou funcionalidades acadêmicas implementadas.
