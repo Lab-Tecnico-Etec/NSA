@@ -2,12 +2,16 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 
-test("login explicitly identifies demo access and does not imply credential verification", async () => {
+test("login clearly identifies the demo and does not collect credentials", async () => {
   const login = await readFile(new URL("../src/pages/Login/Login.jsx", import.meta.url), "utf8");
   const context = await readFile(new URL("../src/context/AuthContext.jsx", import.meta.url), "utf8");
 
-  assert.match(login, /Acesso demonstrativo/);
-  assert.match(login, /usuário e senha ainda não são validados/i);
+  assert.match(login, /Acesse a demonstração/);
+  assert.match(login, /Nenhuma conta real é necessária/);
+  assert.match(login, /não há autenticação real/i);
+  assert.match(login, /Entrar na demonstração/);
+  assert.doesNotMatch(login, /type="password"/);
+  assert.doesNotMatch(login, /RM, CPF ou e-mail/);
   assert.match(context, /services\/mock\/mockData/);
   assert.match(context, /sessionStorage/);
 });
