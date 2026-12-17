@@ -40,3 +40,7 @@ O projeto é independente do Portal CPS. Não utilizar dados pessoais reais de e
 
 ---
 Documentação viva. Alterações de escopo e decisões relevantes devem ser registradas em `docs/DECISOES-E-PENDENCIAS.md`.
+
+## Protótipo anterior preservado
+
+O conteúdo versionado do antigo repositório **NSA-teste** foi copiado para [`prototipo/NSA-teste/`](prototipo/NSA-teste/README-IMPORTACAO.md), mantendo-o separado da implementação principal. A cópia contém 45 arquivos da branch `main`; consulte o [registro de importação](prototipo/NSA-teste/README-IMPORTACAO.md) para conhecer os limites e cuidados. O protótipo é referência de estudo, não uma implementação aprovada ou integrada ao NSA oficial.
