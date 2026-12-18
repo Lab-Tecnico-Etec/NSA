@@ -22,6 +22,7 @@ Este repositório é a fonte documental do projeto: visão, requisitos, jornadas
 - [Experiência e design](docs/EXPERIENCIA-E-DESIGN.md)
 - [Arquitetura e integrações](docs/ARQUITETURA.md)
 - [NSA atual e estratégia de migração](docs/NSA-ATUAL-E-MIGRACAO.md)
+- [Auditoria funcional do NSA existente](docs/AUDITORIA-FUNCIONAL-NSA-EXISTENTE.md)
 - [Ideias e funcionalidades ampliadas](docs/IDEIAS-E-FUNCIONALIDADES.md)
 - [Decisões, riscos e pendências](docs/DECISOES-E-PENDENCIAS.md)
 - [Histórico e rastreabilidade](docs/HISTORICO.md)
