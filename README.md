@@ -26,6 +26,7 @@ Este repositório é a fonte documental do projeto: visão, requisitos, jornadas
 - [Decisões, riscos e pendências](docs/DECISOES-E-PENDENCIAS.md)
 - [Histórico e rastreabilidade](docs/HISTORICO.md)
 - [Análise técnica do protótipo NSA-teste](docs/ANALISE-NSA-TESTE.md)
+- [Estudo de arquitetura e design do NSA 2.0](docs/ESTUDO-ARQUITETURA-E-DESIGN.md)
 
 ## Estado atual
 
