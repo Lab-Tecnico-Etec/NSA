@@ -4,7 +4,7 @@
 
 - O NSA 2.0 é a evolução do NSA utilizado nas Etecs, não um sistema acadêmico genérico.
 - Preservar fluxos essenciais e modernizar a experiência, a arquitetura e a capacidade do produto.
-- NSA e Portal CPS são projetos separados. Este repositório trata apenas do NSA.
+- NSA 2.0 e site institucional da Etec de Itaquera são projetos separados. O site é público e apresenta a unidade; o NSA atende à experiência e aos processos da comunidade escolar. Este repositório trata apenas do NSA.
 - O NSA deve auxiliar a comunidade e os processos educacionais, não substituir sistemas oficiais, responsabilidades humanas ou decisões institucionais.
 - O NSA atual é o principal objeto de análise e evolução.
 - A SED é apenas um exemplo/referência de estudo comparativo. Não é o foco de aprofundamento, integração ou substituição. Outras plataformas também serão referências pontuais, não modelos a copiar.
@@ -41,7 +41,7 @@
 - Nenhuma integração oficial com o NSA em produção.
 - Nenhuma migração de dados.
 - Nenhum acesso autorizado ao banco ou APIs oficiais.
-- Nenhuma aprovação institucional do CPS.
+- Nenhuma aprovação institucional da Etec de Itaquera ou do Centro Paula Souza.
 - Nenhuma regra acadêmica completa validada.
 - Nenhuma pesquisa de campo concluída.
 - Nenhum inventário de catracas/leitores NFC concluído.
