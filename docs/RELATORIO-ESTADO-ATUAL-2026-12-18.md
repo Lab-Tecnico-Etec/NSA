@@ -23,7 +23,7 @@ Este relatório registra a visão discutida até a data indicada. Não represent
 - Não é substituto da SED nem de sistemas oficiais.
 - Não é substituto das responsabilidades de professores, secretaria, coordenação ou direção.
 - Não é uma cópia do Teams, Google Classroom, LinkedIn ou de qualquer outra plataforma.
-- Não é o Portal CPS. O Portal CPS é um projeto separado.
+- Não é o site institucional da Etec de Itaquera. O site institucional da Etec de Itaquera é um projeto separado.
 - Não é uma implementação pronta nem uma autorização para acessar dados ou sistemas institucionais.
 
 ### 2.3 Referências de estudo
@@ -308,7 +308,7 @@ Não pular etapas nem transformar uma hipótese técnica em decisão antes de co
 
 ### Consolidado na documentação
 - Visão ampliada do NSA 2.0.
-- Separação entre NSA e Portal CPS.
+- Separação entre NSA e site institucional da Etec de Itaquera.
 - Delimitação da SED como referência de estudo, não foco.
 - Perfis e áreas funcionais gerais.
 - Propostas de portfólio, currículo, competências, networking e egressos.
@@ -356,7 +356,11 @@ Construir a **matriz mestre de funcionalidades por perfil e processo**, com os c
 
 Em seguida, comparar a matriz com a auditoria do NSA atual e classificar cada capacidade como: atende, atende parcialmente, não atende ou não foi possível confirmar.
 
-## 13. Conclusão
+## 13. Correção de escopo registrada em 23/12/2026
+
+A referência anteriormente chamada de “Portal CPS” neste relatório corresponde ao **site institucional da Etec de Itaquera**. Não é um portal geral do Centro Paula Souza e não representa todas as Etecs e Fatecs. Seu propósito é apresentar publicamente a unidade, seus cursos, notícias, eventos, projetos, produções e realizações. O site e o NSA 2.0 são projetos independentes, com responsabilidades, dados e operação próprios; qualquer integração futura depende de autorização e contratos definidos. Esta correção atualiza a interpretação do relatório sem alterar a data de referência do estado histórico descrito acima.
+
+## 14. Conclusão
 
 A direção do NSA 2.0 é uma plataforma que acompanha o estudante na vida acadêmica, na criação de projetos, na construção de competências, na preparação profissional e na conexão com uma comunidade que continua existindo após a formação. Ao mesmo tempo, deve facilitar o trabalho docente, os processos administrativos e a operação das unidades.
 
