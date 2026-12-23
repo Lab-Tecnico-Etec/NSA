@@ -64,7 +64,7 @@ Estudantes; responsáveis autorizados; professores; secretaria; coordenação; d
 
 ## 7. Escopo e fronteiras
 
-O NSA 2.0 é o ambiente acadêmico/institucional privado. O Portal CPS público é um projeto separado. Eventual compartilhamento de informações deve ocorrer por APIs e políticas próprias, com autorização, finalidade e minimização de dados — nunca por mistura de aplicações, bancos ou permissões.
+O NSA 2.0 é o ambiente acadêmico/institucional da comunidade escolar. O site institucional da Etec de Itaquera é um projeto público separado, destinado a apresentar a unidade, seus cursos, notícias, eventos, projetos e realizações. Ele não é um portal geral do Centro Paula Souza nem um diretório de todas as Etecs e Fatecs. Eventual compartilhamento de informações entre o site e o NSA deve ocorrer por APIs e políticas próprias, com autorização, finalidade e minimização de dados — nunca por mistura de aplicações, bancos ou permissões.
 
 A SED e outras plataformas são referências comparativas pontuais para estudar padrões, fluxos e oportunidades. Não são o foco do NSA 2.0, nem objetivo de reprodução ou substituição. O foco de evolução e análise funcional é o NSA utilizado pelas unidades.
 
