@@ -2,13 +2,13 @@
 
 ## 2026-12-03 — Consolidação inicial da visão
 
-Nas conversas de planejamento do NSA e Portal CPS, o NSA foi definido como produto principal para a comunidade escolar, com escopo de gestão acadêmica e evolução de aprendizagem. Foram debatidos perfis e permissões multiunidade, documentos, planejamento docente, laboratórios, comunicação, identidade, IA assistiva, segurança/LGPD/auditoria, acessibilidade, projetos/TCCs/feiras, portfólio, intercâmbio, carreiras, egressos e memorial.
+Nas conversas de planejamento do NSA e site institucional da Etec de Itaquera, o NSA foi definido como produto principal para a comunidade escolar, com escopo de gestão acadêmica e evolução de aprendizagem. Foram debatidos perfis e permissões multiunidade, documentos, planejamento docente, laboratórios, comunicação, identidade, IA assistiva, segurança/LGPD/auditoria, acessibilidade, projetos/TCCs/feiras, portfólio, intercâmbio, carreiras, egressos e memorial.
 
 Foi considerada uma solução web responsiva e uma possível experiência executável/PWA, com tecnologias como React, FastAPI e PostgreSQL e opções de infraestrutura como Vercel e Oracle Cloud. São hipóteses técnicas, não decisões definitivas.
 
-## 2026-12-06 — Relação com o Portal CPS
+## 2026-12-06 — Relação com o site institucional da Etec de Itaquera
 
-Foi reforçada a necessidade de manter a identidade visual do CPS no Portal CPS, com melhorias próprias. NSA e Portal CPS têm objetivos diferentes e devem permanecer separados. O presente repositório documenta somente NSA.
+Foi reforçada a necessidade de manter a identidade visual do CPS no site institucional da Etec de Itaquera, com melhorias próprias. NSA e site institucional da Etec de Itaquera têm objetivos diferentes e devem permanecer separados. O presente repositório documenta somente NSA.
 
 ## 2026-12-17 — Ampliação da visão e revisão da direção
 
@@ -44,6 +44,10 @@ Foram registradas como propostas:
 Foi esclarecido que a SED é apenas uma referência de estudo comparativo, não foco de aprofundamento, integração ou substituição. O NSA atual permanece como principal objeto de análise e evolução. Outras plataformas também são referências pontuais, não modelos a copiar.
 
 O plano de trabalho foi reafirmado: estudo e descoberta → consolidação de requisitos → arquitetura geral → arquitetura técnica e seleção de tecnologias → engenharia e operação → design e protótipos → implementação → homologação e evolução. Não foram aprovadas stack, arquitetura técnica ou integrações.
+
+## 2026-12-23 — Correção da identidade do projeto público relacionado
+
+Foi corrigida a definição usada em documentos anteriores: o projeto chamado informalmente de “CPS” é o **site institucional da Etec de Itaquera**, não um portal geral do Centro Paula Souza nem uma plataforma de descoberta de todas as Etecs e Fatecs. Seu escopo público é apresentar a unidade, seus cursos, notícias, eventos, projetos, produções e realizações, preservando a identidade institucional de referência e evoluindo a experiência. O NSA 2.0 permanece um projeto separado, voltado à comunidade escolar e aos processos acadêmicos/institucionais. Eventual integração entre os dois depende de autorização e contratos próprios. Esta correção documental não declara aprovação institucional nem altera automaticamente metadados ou nome do repositório do site.
 
 ## Rastreabilidade e atualizações
 
