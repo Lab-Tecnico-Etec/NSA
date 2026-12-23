@@ -52,7 +52,7 @@ A visão atual contempla: identidade e acesso; núcleo acadêmico; ambientes de 
 
 O trabalho seguirá: descoberta → consolidação de requisitos → arquitetura geral → arquitetura técnica e seleção de tecnologias → engenharia e operação → design e protótipos → implementação → homologação e evolução. Não escolher stack, estrutura de pastas ou solução técnica definitiva antes das etapas de estudo correspondentes.
 
-O projeto é independente do Portal CPS. Não utilizar dados pessoais reais de estudantes no protótipo. Dados demonstrativos devem ser sintéticos e identificados como fictícios. Decisões acadêmicas oficiais permanecem sob responsabilidade humana e das regras institucionais aplicáveis.
+O projeto NSA 2.0 é independente do site institucional da Etec de Itaquera (repositório Portal-CPS-Web). O site é voltado à apresentação pública da unidade; o NSA é voltado à experiência e aos processos da comunidade escolar. Não utilizar dados pessoais reais de estudantes no protótipo. Dados demonstrativos devem ser sintéticos e identificados como fictícios. Decisões acadêmicas oficiais permanecem sob responsabilidade humana e das regras institucionais aplicáveis.
 
 ## Protótipo anterior preservado
 
